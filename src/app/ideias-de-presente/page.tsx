@@ -61,6 +61,50 @@ export default function GiftHubPage() {
         </p>
       </section>
 
+      <section className="flex flex-col gap-2 text-slate-700">
+        <h2 className="text-xl font-bold text-slate-900">Qual valor combina com o seu grupo</h2>
+        <p>
+          Não existe valor certo, mas cada faixa costuma servir melhor a um tipo de troca. Se o grupo está em dúvida
+          entre duas, fique com a menor: ninguém reclama de gastar menos.
+        </p>
+        <ul className="ml-5 list-disc">
+          <li>
+            <strong>Até R$ 30:</strong> escola, equipes grandes, amigo chocolate e amigo da onça. O cartão e o embrulho
+            contam tanto quanto o presente.
+          </li>
+          <li>
+            <strong>Até R$ 50:</strong> firma e grupos de amigos. Já dá para escolher pela rotina da pessoa, em vez de ir
+            na lembrancinha.
+          </li>
+          <li>
+            <strong>Até R$ 100:</strong> famílias que trocam um presente só no Natal, no lugar de vários pequenos.
+          </li>
+        </ul>
+      </section>
+
+      <section className="flex flex-col gap-2 text-slate-700">
+        <h2 className="text-xl font-bold text-slate-900">Travou? Faça estas quatro perguntas</h2>
+        <ul className="ml-5 list-disc">
+          <li>Do que essa pessoa reclamou nas últimas semanas? Fone quebrado e café frio já são ideias de presente.</li>
+          <li>O que ela usa todo dia e está gasto?</li>
+          <li>O que ela gosta, mas acha bobagem comprar para si mesma?</li>
+          <li>Quem convive com ela e pode dar uma dica sem contar para o grupo?</li>
+        </ul>
+        <p>
+          Se nada vier à cabeça, uma comida gostosa com um bilhete sincero é uma escolha segura. Só confirme antes se a
+          pessoa tem alguma alergia ou restrição.
+        </p>
+      </section>
+
+      <section className="flex flex-col gap-2 text-slate-700">
+        <h2 className="text-xl font-bold text-slate-900">Quando comprar</h2>
+        <p>
+          Para entrega em casa, compre com pelo menos dez dias de folga, porque dezembro atrasa. Em loja física, vá num dia
+          de semana e peça a nota de troca sem o preço. Se deixou para a véspera, prefira o que se acha em qualquer
+          bairro: livro, planta, chocolate ou um kit montado por você.
+        </p>
+      </section>
+
       <Card highlight>
         <h2 className="text-lg font-bold">Ainda não sorteou?</h2>
         <p className="mt-1 text-slate-700">Crie o grupo, mande o link no WhatsApp e cada um vê só quem tirou. Grátis.</p>

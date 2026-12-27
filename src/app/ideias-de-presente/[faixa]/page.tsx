@@ -66,6 +66,20 @@ export default async function GiftPage({ params }: Props) {
 
       <GiftList groups={page.groups} maxReais={page.maxReais} tag={env.AMAZON_ASSOCIATE_TAG} />
 
+      {page.sections.map((s) => (
+        <section key={s.heading} className="flex flex-col gap-2">
+          <h2 className="text-xl font-bold">{s.heading}</h2>
+          {s.paragraphs.map((p) => (
+            <p key={p} className="text-slate-700">{p}</p>
+          ))}
+          {s.bullets && (
+            <ul className="ml-5 list-disc text-slate-700">
+              {s.bullets.map((b) => <li key={b}>{b}</li>)}
+            </ul>
+          )}
+        </section>
+      ))}
+
       <Card highlight>
         <h2 className="text-lg font-bold">Acerte de primeira com a lista de desejos</h2>
         <p className="mt-1 text-slate-700">

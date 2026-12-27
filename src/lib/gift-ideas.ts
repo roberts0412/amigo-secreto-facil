@@ -18,6 +18,12 @@ export interface GiftGroup {
   ideas: GiftIdea[];
 }
 
+export interface GiftSection {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+}
+
 export interface GiftPage {
   slug: string;
   maxReais: number;
@@ -27,6 +33,8 @@ export interface GiftPage {
   h1: string;
   intro: string;
   groups: GiftGroup[];
+  /** Texto próprio de cada faixa: como escolher e o que evitar nesse valor. */
+  sections: GiftSection[];
   faq: { q: string; a: string }[];
 }
 
@@ -84,6 +92,31 @@ export const GIFT_PAGES: readonly GiftPage[] = [
       },
       funny,
     ],
+    sections: [
+      {
+        heading: "O segredo dos R$ 30: um item bom, não três fracos",
+        paragraphs: [
+          "Com valor baixo, a tentação é encher a sacola com várias coisinhas. Quase sempre funciona melhor escolher uma só, de boa qualidade dentro da categoria. Uma barra de chocolate excelente agrada mais do que um kit de cinco itens que ninguém usa.",
+          "Separe também uma parte do valor para a apresentação. Papel pardo, barbante e um cartão escrito à mão custam pouco e mudam a primeira impressão do presente.",
+        ],
+      },
+      {
+        heading: "Combinações que cabem no valor",
+        paragraphs: ["Se quiser montar um kit, junte itens que façam sentido juntos. Os preços variam por loja, então confira antes de fechar:"],
+        bullets: [
+          "Noite de filme: pipoca para micro-ondas, um chocolate e um bilhete com três indicações de filme",
+          "Pausa no trabalho: caneca simples e um pacote de café ou chá",
+          "Hora de dormir: máscara de dormir e um sachê perfumado",
+          "Para quem estuda: caderno e uma caneta melhor do que a de sempre",
+        ],
+      },
+      {
+        heading: "O que evitar nessa faixa",
+        paragraphs: [
+          "Eletrônicos muito baratos, como fones e carregadores, costumam durar pouco e deixam uma impressão ruim. Perfume e maquiagem também são arriscados, porque a versão barata pode não combinar com a pele ou com o gosto da pessoa. Prefira coisas simples que são boas mesmo custando pouco: papelaria, comida, plantas e jogos de cartas.",
+        ],
+      },
+    ],
     faq: [
       { q: "Dá para dar um bom presente com 30 reais?", a: "Sim. Itens úteis, chocolates e lembrancinhas de cuidado pessoal cabem nesse valor e costumam agradar." },
       { q: "Como saber o que a pessoa quer?", a: "No Amigo Secreto Fácil, cada participante pode montar uma lista de desejos, que só quem a tirou consegue ver." },
@@ -136,6 +169,37 @@ export const GIFT_PAGES: readonly GiftPage[] = [
       },
       funny,
     ],
+    sections: [
+      {
+        heading: "Qual ideia combina com quem você tirou",
+        paragraphs: ["Em vez de pensar em “presente para homem” ou “presente para mulher”, pense na rotina da pessoa:"],
+        bullets: [
+          "Passa o dia no computador: mousepad grande, organizador de mesa ou copo térmico",
+          "Vive recebendo gente em casa: taças, avental ou kit de churrasco",
+          "Chega em casa e quer sossego: pantufa, difusor de aromas ou um bom livro",
+          "Tem criança pequena: jogo de tabuleiro rápido, que a família inteira aproveita",
+          "Está sempre na rua: garrafa térmica ou fone reserva",
+        ],
+      },
+      {
+        heading: "Livro: como acertar sem saber o que a pessoa já leu",
+        paragraphs: [
+          "Fuja do lançamento mais famoso, que ela pode já ter. Escolha pelo assunto que ela comenta, como cozinha, futebol, plantas ou viagem, e prefira livros com fotos ou capítulos curtos para quem não lê todo dia. Peça a nota de troca para presente e deixe dentro do livro.",
+        ],
+      },
+      {
+        heading: "Conta o frete e o embrulho",
+        paragraphs: [
+          "Em compras online, o frete pode levar uma boa fatia dos R$ 50. Veja se o valor combinado inclui a entrega e compre com pelo menos dez dias de folga. Se a pessoa mora longe, confira as medidas do pacote: taças e canecas quebram com mais facilidade no transporte do que livros e pantufas.",
+        ],
+      },
+      {
+        heading: "O que evitar nessa faixa",
+        paragraphs: [
+          "Roupa sem saber o tamanho, produto de pele para quem você não conhece bem e decoração de gosto muito pessoal. Skincare é ótimo quando a pessoa pediu, mas de surpresa pode causar alergia ou parecer indireta. Se escolher pantufa, descubra a numeração pela lista de desejos ou por uma pergunta anônima.",
+        ],
+      },
+    ],
     faq: [
       { q: "O que dar de amigo secreto de 50 reais para homem?", a: "Kit de churrasco, garrafa térmica, copo térmico e jogos costumam agradar. A lista de desejos tira a dúvida." },
       { q: "E para mulher?", a: "Kits de skincare, difusor de aromas, livros e pantufas são escolhas populares. Mas cada pessoa é única: consulte a lista de desejos." },
@@ -186,6 +250,39 @@ export const GIFT_PAGES: readonly GiftPage[] = [
         ],
       },
       funny,
+    ],
+    sections: [
+      {
+        heading: "Por que pesquisar mais nessa faixa",
+        paragraphs: [
+          "Com R$ 100, um erro pesa mais no bolso, e a diferença entre um produto bom e um ruim fica maior. Antes de comprar um eletrônico, leia as avaliações de três estrelas: elas costumam contar os defeitos reais, sem o entusiasmo das de cinco nem a raiva das de uma.",
+        ],
+        bullets: [
+          "Fone Bluetooth: veja a duração da bateria e se o modelo tem garantia no Brasil",
+          "Carregador portátil: confira a capacidade informada e o selo da Anatel, e desconfie de número muito alto por preço muito baixo",
+          "Caixa de som: compare o tamanho nas medidas, porque a foto engana",
+          "Luminária: veja se liga na tomada ou só por USB",
+        ],
+      },
+      {
+        heading: "Um presente ou um kit?",
+        paragraphs: [
+          "Se você conhece a pessoa, escolha um item só, que ela não compraria para si. Se não conhece, um kit reduz o risco, porque pelo menos uma parte vai agradar. Um exemplo para quem gosta de café: cafeteira manual, um pacote de café em grãos ou moído e um cartão com a receita.",
+          "Para quem acabou de se mudar, a manta de sofá com uma vela funciona bem. Para quem viaja muito, uma mochila simples ou um organizador de mala resolve um problema de verdade.",
+        ],
+      },
+      {
+        heading: "Guarde a nota para troca",
+        paragraphs: [
+          "Peça a nota de troca sem o preço e coloque num envelope junto do presente. Em lojas online, veja o prazo de devolução antes de comprar: se você compra no começo de dezembro e entrega no dia 24, o prazo pode acabar antes de a pessoa abrir.",
+        ],
+      },
+      {
+        heading: "O que evitar nessa faixa",
+        paragraphs: [
+          "Vinho para quem você não sabe se bebe, faca para quem tem criança pequena circulando pela cozinha e perfume escolhido pelo seu gosto. E respeite o teto: num grupo que combinou R$ 100, um presente de R$ 200 deixa todos os outros sem graça.",
+        ],
+      },
     ],
     faq: [
       { q: "100 reais é muito para amigo secreto?", a: "Depende do grupo. Na firma, R$ 50 é mais comum; em família, R$ 100 aparece bastante. O importante é todos combinarem o mesmo valor." },

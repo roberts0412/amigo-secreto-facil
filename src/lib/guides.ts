@@ -226,60 +226,93 @@ export const GUIDES: readonly Guide[] = [
     slug: "amigo-secreto-na-empresa",
     title: "Amigo secreto na empresa: como organizar na firma",
     description:
-      "Dicas para organizar o amigo secreto da empresa: valor justo, colegas em home office, presentes neutros, horário da confraternização e como evitar saias justas.",
+      "Como organizar o amigo secreto da empresa: convite pronto para copiar, valor justo, equipe remota, presentes neutros e o que fazer ao tirar o chefe.",
     h1: "Amigo secreto na empresa: como organizar sem saia justa",
-    summary: "Valor justo, colegas remotos e presentes neutros para a confraternização da firma.",
+    summary: "Convite pronto, valor justo, equipe remota e o que fazer quando você tira o chefe.",
     intro:
-      "O amigo secreto da firma tem desafios próprios: gente de áreas diferentes que mal se conhece, salários diferentes, colegas em home office e aquela preocupação de não dar um presente constrangedor para o chefe. Com algumas combinações simples, ele vira um dos momentos mais leves do ano.",
-    updated: "2026-10-13",
+      "O amigo secreto da firma tem desafios próprios: gente de áreas diferentes que mal se conhece, salários diferentes, colegas em home office e aquela preocupação de não dar um presente constrangedor. Este guia é para quem ficou com a missão de organizar, com as mensagens prontas e as decisões que é melhor tomar antes do convite.",
+    updated: "2026-12-27",
     emoji: "💼",
     sections: [
       {
-        heading: "Participação é opcional",
+        heading: "Antes do convite: três decisões",
         paragraphs: [
-          "Deixe claro desde o convite que ninguém é obrigado a participar. Tem gente que está com o orçamento apertado, tem gente que não gosta da brincadeira. Uma participação forçada costuma render o pior presente da festa.",
+          "Resolver estas três coisas primeiro evita que o grupo da firma vire uma assembleia:",
+        ],
+        bullets: [
+          "Quem participa: só a equipe, o andar ou a empresa toda? Acima de umas 25 pessoas, é melhor dividir por área, senão a revelação não cabe no horário",
+          "Se vai ser no expediente: combine com a liderança antes de divulgar e reserve a sala ou a copa",
+          "Quem ajuda você: uma segunda pessoa cobre suas férias, sua folga e o dia em que tudo acontece ao mesmo tempo",
         ],
       },
       {
-        heading: "Valor que serve para todos",
+        heading: "Participação é opcional de verdade",
         paragraphs: [
-          "Numa empresa, o valor precisa caber no bolso de quem ganha menos. Um teto mais baixo deixa todo mundo à vontade e estimula presentes criativos. Se a equipe quiser algo mais caprichado, uma alternativa é a empresa bancar parte do valor.",
+          "Tem gente com o orçamento apertado, gente que não comemora o Natal e gente que simplesmente não gosta da brincadeira. Escreva no convite que ninguém precisa participar nem explicar o motivo, e não publique a lista de quem ficou de fora.",
+          "Quem não entra no sorteio continua convidado para o lanche. Esse detalhe faz diferença: a pessoa recusa a troca de presentes, não o convívio com o time.",
+        ],
+      },
+      {
+        heading: "Um convite pronto para copiar",
+        paragraphs: [
+          "“Oi, pessoal! Vamos fazer o amigo secreto do time. O valor é até R$ 40 e a troca vai ser no dia 17, às 15h, na copa. Quem quiser participar entra pelo link até sexta, dia 5. É opcional, e quem não entrar está convidado para o lanche do mesmo jeito. Qualquer dúvida, me chama no privado.”",
+          "Repare que a mensagem já responde valor, data, horário, local e prazo. Se faltar um desses, alguém vai perguntar no grupo, e a conversa se perde no meio das mensagens de trabalho.",
+        ],
+      },
+      {
+        heading: "Como chegar a um valor justo",
+        paragraphs: [
+          "O valor precisa caber no bolso de quem ganha menos, não na média. Estagiários e aprendizes raramente vão reclamar em público de um valor alto; eles só deixam de participar. Se você tem dúvida entre dois valores, escolha o menor.",
+          "Para equipes com muita diferença de salário, o amigo chocolate é uma boa saída: o presente é parecido para todo mundo e ninguém compara preço. Outra opção é a empresa bancar o lanche, para que o presente seja o único gasto de cada um.",
+        ],
+      },
+      {
+        heading: "Tirei o chefe. E agora?",
+        paragraphs: [
+          "Trate como trataria qualquer colega: mesmo valor, mesmo cuidado. Passar do teto para impressionar chama atenção do jeito errado e deixa o resto do time desconfortável. Um presente ligado a algo que a pessoa comenta no dia a dia, como café, corrida ou um time, resolve bem.",
+          "Se você é a liderança e tirou alguém da equipe, evite presentes que pareçam recado: livro sobre produtividade, agenda para quem se atrasa, curso de organização. Mesmo sem intenção, a pessoa pode ler como crítica.",
         ],
       },
       {
         heading: "Colegas em home office ou em outras cidades",
         paragraphs: [
-          "Com equipes espalhadas, o sorteio online resolve: cada um entra pelo link quando puder, sem precisar estar no escritório no dia. Para a troca, há duas opções:",
+          "No sorteio online, cada um entra pelo link quando puder, sem precisar ir ao escritório. O que exige planejamento é a entrega:",
         ],
         bullets: [
-          "Cada pessoa envia o presente pelo correio ou por entrega de loja, direto para o endereço do colega",
-          "A revelação acontece numa chamada de vídeo, com todo mundo abrindo o presente junto",
-          "Em equipes híbridas, quem está remoto participa da roda pela chamada",
+          "Faça o sorteio umas quatro semanas antes, porque as entregas atrasam em dezembro",
+          "Peça que cada pessoa remota coloque na lista de desejos um endereço de entrega ou diga onde prefere receber; só quem a tirou vê a lista",
+          "Combine se o frete está dentro ou fora do valor",
+          "Na revelação, deixe uma pessoa responsável pela câmera e chame os remotos no começo da roda, antes que a chamada fique cansativa",
         ],
       },
       {
-        heading: "Presentes seguros para colegas",
+        heading: "Presentes seguros para quem você mal conhece",
         paragraphs: [
-          "Quando você não conhece bem a pessoa que tirou, prefira coisas úteis e neutras. Bebidas alcoólicas, roupas íntimas, perfumes fortes e presentes com piada sobre aparência ou religião costumam dar errado no ambiente de trabalho.",
+          "Útil e neutro quase sempre funciona. Algumas ideias, separadas pelo que dá para observar no trabalho:",
         ],
         bullets: [
-          "Itens de mesa: organizador, suporte de celular, luminária pequena",
-          "Caneca térmica ou garrafa de água",
-          "Livro de um tema que a pessoa já comentou",
-          "Chocolates ou cafés especiais",
-          "Plantas pequenas, como suculentas",
+          "Vive com a caneca na mão: café especial, chá ou caneca térmica",
+          "Mesa cheia de coisas: organizador, suporte de celular ou luminária pequena",
+          "Traz marmita: bolsa térmica ou jogo de talheres com estojo",
+          "Tem planta na mesa: uma suculenta ou um vaso bonito",
+          "Você não sabe nada: chocolate com um cartão escrito à mão",
         ],
       },
       {
-        heading: "Escolha bem o horário",
+        heading: "O que deixar de fora",
         paragraphs: [
-          "Confraternização no fim do expediente esvazia rápido, porque tem gente que precisa buscar filho ou pegar condução longe. Se possível, faça a troca no horário do almoço ou no meio da tarde, quando a maioria está presente.",
+          "Bebida alcoólica, roupa íntima, perfume, remédio ou produto para emagrecer e qualquer piada com aparência, idade, religião ou política. O problema nem sempre é o presente em si, é ele ser aberto na frente de vinte colegas. Se você precisaria explicar que era brincadeira, escolha outro.",
         ],
       },
       {
-        heading: "Lista de desejos ajuda mais do que parece",
+        heading: "Roteiro para uma troca de uma hora",
         paragraphs: [
-          "Na firma, a lista de desejos vale ouro: ninguém precisa ficar puxando assunto para descobrir o que o colega gosta. Peça para cada pessoa colocar pelo menos duas ideias dentro do valor combinado.",
+          "Fim de expediente esvazia rápido, porque tem gente que busca filho ou pega condução longe. Prefira o meio da tarde ou o fim do almoço. Para um grupo de até 20 pessoas, este roteiro cabe em uma hora:",
+        ],
+        bullets: [
+          "10 minutos: todo mundo chega, se serve e deixa os presentes numa mesa",
+          "40 minutos: a roda, com cerca de dois minutos por pessoa",
+          "10 minutos: foto do grupo e folga para os atrasos",
         ],
       },
     ],
@@ -288,59 +321,78 @@ export const GUIDES: readonly Guide[] = [
     slug: "amigo-secreto-em-familia",
     title: "Amigo secreto em família: dicas para o Natal",
     description:
-      "Como organizar o amigo secreto da família no Natal: crianças, avós, parentes que moram longe, casais que não se tiram e um valor que agrade a todos.",
+      "Como organizar o amigo secreto da família no Natal: crianças, avós sem celular, parentes longe, casais que não se tiram e um valor que agrade a todos.",
     h1: "Amigo secreto em família: dicas para um Natal sem confusão",
     summary: "Crianças, avós, parentes longe e casais: como fazer a troca da família funcionar.",
     intro:
-      "Em família, o amigo secreto resolve um problema real: em vez de cada pessoa comprar um presente para todo mundo, cada uma compra um só, mais caprichado. Mas família junta gerações diferentes, gente que mora longe e casais. Algumas combinações deixam tudo mais fácil.",
-    updated: "2026-10-13",
+      "Em família, o amigo secreto resolve um problema real: em vez de comprar presente para todo mundo, cada pessoa compra um só, mais caprichado. Mas família junta gerações, orçamentos e casas diferentes. Aqui estão as decisões que evitam aquela conversa atravessada na véspera da ceia.",
+    updated: "2026-12-27",
     emoji: "🎄",
     sections: [
       {
+        heading: "Quanto a família economiza",
+        paragraphs: [
+          "Faça a conta e mostre no grupo, porque ela convence os indecisos. Numa família de 10 pessoas em que cada um dá uma lembrança de R$ 30 para os outros nove, cada pessoa gasta R$ 270. No amigo secreto com teto de R$ 100, cada um gasta R$ 100 e recebe um presente melhor do que nove lembrancinhas.",
+          "Se alguém sente falta de presentear mais gente, combine que o amigo secreto vale entre os adultos e que as crianças continuam ganhando presente de quem quiser dar.",
+        ],
+      },
+      {
         heading: "Defina quem entra",
         paragraphs: [
-          "Família grande costuma ter dúvida sobre namorados, cunhados e agregados. Uma regra simples é: quem vai estar na ceia, participa. Se alguém não vai poder ir, mas quer participar, combine como o presente vai chegar.",
+          "Namorado recente, cunhado, a amiga que sempre passa o Natal junto: a regra mais simples é que quem vai estar na ceia está convidado a participar. Assim ninguém precisa decidir quem é ou não é da família.",
+          "Para quem está chegando agora, avise que é opcional e conte como a brincadeira costuma ser. Entrar num amigo secreto cheio de piada interna sem contexto pode ser desconfortável.",
         ],
       },
       {
-        heading: "Crianças no amigo secreto",
+        heading: "Crianças: junto ou separado?",
         paragraphs: [
-          "Crianças adoram participar, mas presente para criança e presente para adulto são mundos diferentes. Duas formas comuns de resolver:",
+          "Depende da idade e de quantas são. Como ponto de partida:",
         ],
         bullets: [
-          "Fazer dois sorteios separados: um só das crianças e outro dos adultos",
-          "Fazer um sorteio só, mas pedir que cada criança tenha uma lista de desejos montada com ajuda dos pais",
-          "Os pais ajudam a criança a escolher e pagar o presente de quem ela tirou",
+          "Três crianças ou mais: faça dois grupos, um só delas e outro dos adultos. Cada sorteio precisa de pelo menos três pessoas",
+          "Uma ou duas crianças: elas entram no sorteio dos adultos, com a lista de desejos montada pelos pais",
+          "Até uns 5 anos: a criança não guarda segredo, então conte quem ela tirou só perto do dia",
+          "Adolescentes: deixe escolherem em qual grupo querem ficar",
         ],
       },
       {
-        heading: "Avós e quem não usa muito o celular",
+        heading: "Avós e quem não usa celular",
         paragraphs: [
-          "Nem todo mundo da família se vira bem com links e aplicativos. Nesse caso, um parente pode entrar no grupo pelo celular junto com a pessoa, ou o organizador pode ajudar no dia do sorteio. O importante é que o resultado continue em segredo.",
+          "Escolha um ajudante para cada pessoa, de preferência alguém que não more com ela e saiba guardar segredo. O ajudante abre o convite, cadastra o nome, anota o PIN de acesso num papel e, depois do sorteio, mostra o resultado em particular.",
+          "Aproveite para montar a lista de desejos junto. Pergunte o que está faltando ou o que está velho em casa, em vez de “o que você quer ganhar?”. A segunda pergunta quase sempre recebe a mesma resposta: “não precisa de nada”.",
         ],
       },
       {
-        heading: "Casais e quem mora junto",
+        heading: "Casais e quem mora na mesma casa",
         paragraphs: [
-          "Casais quase sempre ficam de fora um do outro, já que vão trocar presentes de qualquer jeito. Em algumas famílias, também é comum que pais e filhos que moram na mesma casa não se tirem. Combine isso antes e cadastre como exceção no sorteio.",
+          "Casal normalmente já troca presente entre si, então vale cadastrar a regra de que um não tira o outro. Faça isso antes do sorteio e nos dois sentidos.",
+          "Cuidado para não exagerar nas restrições. Numa família pequena, se ninguém pode tirar quem mora junto, irmão nem cunhado, sobram poucas combinações e fica fácil adivinhar os pares, ou o sorteio nem fecha. Com menos de oito pessoas, limite as regras aos casais.",
         ],
       },
       {
         heading: "Parentes que moram longe",
         paragraphs: [
-          "Quem mora em outra cidade pode participar do sorteio normalmente. Se não puder ir à ceia, há duas saídas: mandar o presente pelo correio com antecedência ou entregar a outro parente que vai à festa. Uma chamada de vídeo na hora da revelação também ajuda a matar a saudade.",
+          "Quem não vai à ceia pode participar de três jeitos: enviar o presente pelo correio, comprar numa loja que entregue direto no endereço da pessoa ou mandar por um parente que vai viajar. Combine que tudo chegue até dia 20, porque depois disso qualquer atraso cai no feriado.",
+          "Na hora da troca, ligue por vídeo e deixe a pessoa de longe ser uma das primeiras. Assim ela não fica esperando a roda inteira do outro lado da tela.",
         ],
       },
       {
-        heading: "Valor que não pesa para ninguém",
+        heading: "Como falar de dinheiro sem constranger",
         paragraphs: [
-          "Em família, a diferença de renda costuma ser maior do que entre amigos. Pergunte o valor em particular para quem você imagina que pode ter mais dificuldade e use isso como referência. Ninguém deveria deixar de participar por causa do preço.",
+          "Em família, a diferença de renda costuma ser maior do que entre amigos, e pouca gente admite no grupo que o valor está alto. Pergunte no privado para quem você imagina que está mais apertado e use a resposta como teto, sem dizer de onde veio o número.",
+          "No grupo, apresente como proposta fechada: “Pensei em até R$ 60 este ano, alguém se opõe?”. É mais rápido que uma votação aberta, que costuma puxar o valor para cima.",
         ],
       },
       {
-        heading: "Uma tradição divertida",
+        heading: "Escolha o momento da troca",
         paragraphs: [
-          "Muitas famílias fazem a revelação depois da ceia, com cada um descrevendo quem tirou. Para deixar mais divertido, combine que a descrição precisa ter uma história engraçada ou uma lembrança com a pessoa. É o momento em que surgem as melhores histórias do ano.",
+          "Depois da ceia parece natural, mas à meia-noite as crianças já dormiram e parte do pessoal quer ir embora. Trocar antes de servir a comida, por volta das 21h, costuma juntar mais gente. No almoço do dia 25, faça a roda antes da sobremesa.",
+        ],
+      },
+      {
+        heading: "Uma ideia para virar tradição",
+        paragraphs: [
+          "Peça que cada pessoa, ao descrever quem tirou, conte uma lembrança com ela. Alguém grava em vídeo e manda no grupo depois. Com os anos, a gravação vale mais do que os presentes, principalmente as histórias contadas pelos mais velhos.",
         ],
       },
     ],
@@ -412,66 +464,96 @@ export const GUIDES: readonly Guide[] = [
     slug: "brincadeiras-para-revelar-amigo-secreto",
     title: "8 brincadeiras para revelar o amigo secreto",
     description:
-      "Ideias de brincadeiras para a hora da revelação do amigo secreto: mímica, charadas, desenho, música, perguntas de sim ou não e outras dinâmicas para a festa.",
+      "8 brincadeiras para a revelação do amigo secreto, com passo a passo, material e tempo: mímica, desenho, sim ou não, música, bilhete anônimo e mais.",
     h1: "Brincadeiras para a hora de revelar o amigo secreto",
-    summary: "Mímica, charadas, desenho e outras dinâmicas para animar a revelação.",
+    summary: "Oito dinâmicas com passo a passo, material necessário e tempo por pessoa.",
     intro:
-      "A revelação é o ponto alto do amigo secreto. A forma clássica, descrever a pessoa até o grupo adivinhar, funciona bem, mas dá para variar. Aqui estão algumas dinâmicas para deixar a festa mais animada, das mais tranquilas às mais barulhentas.",
-    updated: "2026-10-13",
+      "A revelação é o ponto alto do amigo secreto. Descrever a pessoa até o grupo adivinhar funciona bem, mas dá para variar. Aqui estão oito brincadeiras, com o que você precisa, como jogar e para qual grupo cada uma serve, além de um jeito rápido de escolher.",
+    updated: "2026-12-27",
     emoji: "🎉",
     sections: [
       {
+        heading: "Como escolher em um minuto",
+        paragraphs: ["Pense primeiro em quem vai estar na roda, depois na brincadeira:"],
+        bullets: [
+          "O grupo mal se conhece: perguntas de sim ou não ou charada em três pistas",
+          "Tem criança: desenho ou mímica",
+          "Tem gente tímida: bilhete anônimo, em que ninguém precisa improvisar",
+          "Turma íntima e barulhenta: mímica, música ou pacote misterioso",
+          "Mais de 20 pessoas: charada em três pistas, que é a mais rápida",
+          "Por chamada de vídeo: sim ou não, música ou bilhete",
+        ],
+      },
+      {
         heading: "1. A descrição clássica",
         paragraphs: [
-          "Quem vai revelar fala qualidades, manias e lembranças da pessoa que tirou, sem dizer o nome nem citar algo óbvio demais logo de cara. O grupo vai chutando até acertar. Funciona em qualquer grupo e não precisa de preparação.",
+          "Material: nenhum. Tempo: dois minutos por pessoa. Quem revela fala hábitos, qualidades e lembranças de quem tirou, começando pelo menos óbvio. O grupo vai chutando até acertar.",
+          "Para ficar melhor, proíba três palavras antes de começar, como “legal”, “gente boa” e “amiga”. Sem elas, todo mundo precisa dizer algo de verdade sobre a pessoa.",
         ],
       },
       {
         heading: "2. Mímica",
         paragraphs: [
-          "Sem falar nada, a pessoa imita um jeito, uma mania ou uma frase típica de quem tirou. É a dinâmica que mais rende risada, principalmente em grupos de amigos e de trabalho que se conhecem bem.",
+          "Material: nenhum. Tempo: um a dois minutos. Sem falar, a pessoa imita um hábito de quem tirou: o jeito de atender o telefone, de chegar atrasado, de torcer. Vale combinar que ninguém imita aparência, sotaque ou jeito de andar, para a graça não virar ofensa.",
         ],
       },
       {
         heading: "3. Desenho rápido",
         paragraphs: [
-          "Com papel e caneta, a pessoa tem um minuto para desenhar quem tirou. Quanto pior o desenho, melhor a brincadeira. Funciona muito bem com crianças.",
+          "Material: papel grande e canetão. Tempo: um minuto de desenho e um de palpites. A pessoa desenha quem tirou ou algo que lembre ela, sem escrever letras nem números. Quanto pior o desenho, melhor.",
+          "Guarde os desenhos: entregar cada um junto com o presente vira uma lembrança que não custa nada.",
         ],
       },
       {
         heading: "4. Perguntas de sim ou não",
         paragraphs: [
-          "O grupo faz perguntas (“é homem?”, “usa óculos?”, “chegou atrasado hoje?”) e quem vai revelar só pode responder sim ou não. Ganha quem acertar com menos perguntas.",
+          "Material: nenhum. Tempo: dois minutos. O grupo pergunta e quem revela só responde sim ou não. São no máximo dez perguntas; se acabarem, a pessoa entrega o nome. Se o grupo travar, sugira perguntas como estas:",
+        ],
+        bullets: [
+          "Essa pessoa já chegou atrasada este ano?",
+          "Ela prefere doce a salgado?",
+          "Ela está sentada do lado direito da roda?",
+          "Já viajou com alguém que está aqui?",
+          "Ela ia odiar aparecer num vídeo cantando?",
         ],
       },
       {
         heading: "5. A música da pessoa",
         paragraphs: [
-          "A pessoa toca no celular um trecho de uma música que lembra quem tirou: a que ela vive cantando, a do time dela, a de uma viagem que fizeram juntos. O grupo tenta adivinhar pela música.",
+          "Material: celular e caixinha de som. Tempo: um a dois minutos. Cada um escolhe antes uma música que lembre quem tirou e toca uns 20 segundos. O grupo dá o palpite e só depois a pessoa explica a escolha.",
+          "Peça as músicas um dia antes e monte uma playlist na ordem da roda. Procurar a faixa na hora, com internet ruim, é o que mais atrasa essa brincadeira.",
         ],
       },
       {
         heading: "6. Charada em três pistas",
         paragraphs: [
-          "Três pistas, da mais difícil para a mais fácil. Se o grupo acertar já na primeira, ponto para quem adivinhou. Dá um tom de competição que anima grupos grandes.",
+          "Material: um papel para marcar os pontos. Tempo: um minuto. São três pistas, da mais difícil à mais fácil. Quem acerta na primeira ganha três pontos; na segunda, dois; na terceira, um.",
+          "Um exemplo: “Já morou em três cidades.” Depois: “Não vive sem café.” Por fim: “Foi quem trouxe o bolo hoje.” No fim da roda, quem tiver mais pontos escolhe primeiro a sobremesa.",
         ],
       },
       {
         heading: "7. Bilhete anônimo",
         paragraphs: [
-          "Antes da festa, cada pessoa escreve um bilhete para quem tirou, sem assinar. Na revelação, os bilhetes são lidos em voz alta e o grupo tenta adivinhar quem escreveu para quem.",
+          "Material: papel, caneta e uma caixa. Tempo: um minuto. Antes da festa, cada um escreve um bilhete para quem tirou, sem assinar, e coloca o nome de quem vai receber do lado de fora. Uma pessoa lê em voz alta, e quem recebeu tenta adivinhar quem escreveu.",
+          "Aqui a brincadeira se inverte: em vez de descobrir quem foi tirado, o grupo descobre quem tirou. Digite os bilhetes no computador se a turma reconhece a letra de todo mundo.",
         ],
       },
       {
-        heading: "8. Amigo da onça: o presente fala por si",
+        heading: "8. Pacote misterioso",
         paragraphs: [
-          "No amigo da onça, a revelação pode ser ao contrário: a pessoa entrega primeiro o presente engraçado, ainda embrulhado, e o grupo tenta descobrir para quem é só pelo formato do pacote.",
+          "Material: só capricho no embrulho. Tempo: dois minutos. Quem revela mostra o pacote e o grupo pode sacudir, pesar e apalpar. Pelo formato e pelo barulho, tentam descobrir para quem é e o que tem dentro. Combina muito com o amigo da onça, em que o embrulho costuma mentir.",
         ],
       },
       {
-        heading: "Dica para não perder o ritmo",
+        heading: "Quanto tempo reservar",
         paragraphs: [
-          "Em grupos grandes, a revelação pode demorar. Combine um tempo máximo por pessoa e, se o grupo não acertar em dois minutos, quem está revelando pode dar uma pista bem óbvia.",
+          "Multiplique o número de pessoas pelos minutos da brincadeira e some mais um minuto por pessoa, para abrir o presente e agradecer. Com 15 pessoas na descrição clássica, são 15 vezes três: 45 minutos. Se passar de uma hora, troque por uma dinâmica mais curta ou divida a roda em duas partes, com um intervalo para comer.",
+        ],
+      },
+      {
+        heading: "Se a roda travar",
+        paragraphs: [
+          "Às vezes duas pessoas se tiraram e a corrente fecha antes de todo mundo participar. É normal: quem ainda não foi começa uma nova rodada. E, se alguém ficar nervoso na hora de falar, deixe a pessoa só ler um cartão ou passar a vez. Brincadeira boa não força ninguém.",
         ],
       },
     ],
@@ -540,61 +622,80 @@ export const GUIDES: readonly Guide[] = [
   },
   {
     slug: "regras-do-amigo-da-onca",
-    title: "Amigo da onça: regras e ideias de presente engraçado",
+    title: "Amigo da onça com roubo de presentes: como jogar",
     description:
-      "Como funciona o amigo da onça: regras para a brincadeira ser divertida sem ofender ninguém, ideias de presentes engraçados e baratos e como organizar a troca.",
-    h1: "Amigo da onça: regras e ideias para a brincadeira dar certo",
-    summary: "Presentes engraçados sem ofender ninguém: regras e ideias baratas.",
+      "Como jogar o amigo da onça com roubo de presentes: passo a passo da rodada, limite de roubos, exemplo com seis pessoas, variações e soluções para impasses.",
+    h1: "Amigo da onça com roubo de presentes: regras e passo a passo",
+    summary: "A versão em que dá para roubar o presente dos outros, explicada rodada por rodada.",
     intro:
-      "No amigo da onça, a graça não está no presente caro, e sim na risada de quem abre o pacote. A brincadeira é uma das mais divertidas do fim do ano, mas precisa de alguns limites para ninguém sair chateado. Aqui vão as regras mais comuns e boas ideias de presente.",
-    updated: "2026-10-13",
+      "Na versão com roubo, também chamada de amigo ladrão, ninguém tira um nome: os presentes ficam no centro e cada pessoa, na sua vez, abre um pacote novo ou rouba um que já foi aberto. Parece confuso até a primeira rodada. Este guia explica as regras, mostra um exemplo completo e resolve as discussões que sempre aparecem no meio do jogo.",
+    updated: "2026-12-27",
     emoji: "🐆",
     sections: [
       {
-        heading: "Como funciona",
-        paragraphs: [
-          "O sorteio é igual ao do amigo secreto: cada pessoa tira alguém e compra um presente. A diferença é o tipo de presente: algo engraçado, inútil, inesperado ou propositalmente brega. Em muitos grupos, o valor é bem baixo, de R$ 10 a R$ 30.",
-        ],
-      },
-      {
-        heading: "Regras para ninguém sair chateado",
-        paragraphs: ["A brincadeira só é boa quando todo mundo ri junto. Combine antes:"],
+        heading: "O que você precisa",
+        paragraphs: ["Dá para montar em cinco minutos:"],
         bullets: [
-          "Nada de piadas com aparência, peso, idade ou religião",
-          "Nada que constranja a pessoa na frente da família ou dos colegas",
-          "Nada que estrague, suje ou possa machucar",
-          "Se o grupo tem crianças, os presentes precisam ser adequados para elas",
-          "O valor combinado vale para todos, mesmo sendo brincadeira",
+          "Um presente embrulhado por pessoa, sem nome e dentro do valor combinado",
+          "Papéis numerados de 1 até o total de participantes",
+          "Uma mesa ou um tapete no centro da roda",
+          "Alguém para ser o juiz e contar os roubos, que também pode jogar",
+          "De 6 a 20 pessoas: com menos, quase não há o que roubar; com mais, demora demais",
         ],
       },
       {
-        heading: "Ideias de presentes engraçados",
-        paragraphs: ["Clássicos que quase sempre funcionam:"],
+        heading: "Passo a passo da rodada",
+        paragraphs: [
+          "Todos colocam os presentes no centro e tiram um número. O número 1 escolhe um pacote, abre e mostra para todo mundo. A partir do número 2, a pessoa da vez escolhe entre duas opções: abrir um pacote do centro ou roubar um presente já aberto.",
+          "Quem foi roubado joga de novo na mesma hora: abre um pacote novo ou rouba de outra pessoa. Só não pode pegar de volta, naquele momento, o presente que acabou de perder. A vez passa para o próximo número quando alguém abre um pacote do centro.",
+        ],
+      },
+      {
+        heading: "As três regras que evitam briga",
+        paragraphs: ["Leia em voz alta antes de começar:"],
         bullets: [
-          "Meias com estampas absurdas",
-          "Caneca com uma frase que tem tudo a ver com a pessoa",
-          "Almofada de pum",
-          "Um troféu de “melhor desculpa para chegar atrasado”",
-          "Um kit de sobrevivência para segunda-feira",
-          "Um pacote enorme com um presente minúsculo dentro",
+          "Cada presente pode ser roubado no máximo três vezes. Depois do terceiro roubo, fica com quem está",
+          "Não vale roubar de volta na mesma rodada",
+          "O número 1 joga de novo no final, porque foi o único que começou sem nada para roubar",
         ],
       },
       {
-        heading: "A embalagem é metade da graça",
+        heading: "Um exemplo com seis pessoas",
         paragraphs: [
-          "Caixas dentro de caixas, muito papel e muita fita deixam o momento de abrir ainda mais engraçado. Uma caixa de eletrodoméstico com um par de meias dentro sempre rende risada.",
+          "Ana tirou o número 1 e abriu uma caneca com frase engraçada. Bruno, o 2, preferiu abrir um pacote e achou uma caixa de bombons. Carla, a 3, roubou os bombons do Bruno. Ele jogou de novo, não podia pegar os bombons de volta e roubou a caneca da Ana. Ana então abriu um pacote e encontrou um rolo de papel higiênico com laço.",
+          "Diego, o 4, roubou os bombons da Carla, no segundo roubo dessa caixa, e Carla abriu uma almofada de pum. Elisa, a 5, roubou os bombons do Diego. Foi o terceiro roubo, então a caixa ficou com ela até o fim. Diego abriu um par de meias, e Fábio, o 6, abriu o último pacote.",
+          "No final, Ana usou a jogada extra para trocar o papel higiênico por um dos presentes que ainda não estavam travados. É por isso que o número 1, que parece azar, às vezes é a melhor posição.",
         ],
       },
       {
-        heading: "Versão mista: onça com um mimo",
+        heading: "Que tipo de presente funciona",
         paragraphs: [
-          "Alguns grupos preferem uma versão mais leve: o presente principal é engraçado, mas vem junto com uma pequena lembrança útil ou um chocolate. Assim a pessoa ri na hora e ainda leva algo para casa.",
+          "Como ninguém sabe quem vai ficar com o quê, evite tamanho, nome e piada com uma pessoa específica. O jogo fica melhor quando há mistura: alguns presentes que todo mundo quer e outros que ninguém quer. Sem os bons, não há roubo; sem os ruins, não há risada.",
+          "Uma forma de garantir a mistura é combinar que metade do grupo leva algo útil e a outra metade leva algo absurdo. Para sorteio com nome e ideias de presente engraçado por valor, veja a nossa página sobre o amigo da onça.",
         ],
       },
       {
-        heading: "Troca com roubo de presentes",
+        heading: "Variações para mudar o ritmo",
+        paragraphs: ["Depois que o grupo pega o jeito, dá para apimentar:"],
+        bullets: [
+          "Pacotes fechados: ninguém abre nada até o fim, e os roubos são feitos no escuro, pelo tamanho e pelo barulho",
+          "Dado: quem tira 1 ou 2 abre, 3 ou 4 rouba, 5 troca com o vizinho e 6 escolhe o que quiser",
+          "Cronômetro: 30 segundos para decidir, senão a pessoa é obrigada a abrir um pacote",
+          "Cadeado: cada jogador pode proteger o próprio presente uma única vez na partida",
+        ],
+      },
+      {
+        heading: "Dúvidas que aparecem no meio do jogo",
         paragraphs: [
-          "Uma variação popular é a troca com “roubo”: os presentes ficam no centro, cada pessoa escolhe um pacote ou rouba um presente já aberto de outra pessoa. Funciona melhor quando todos os presentes têm valor parecido e o grupo leva na brincadeira.",
+          "Posso roubar o presente que eu mesmo trouxe? Pode, mas perde a graça; muitos grupos proíbem. E se eu abrir o meu? Embrulhe de novo e escolha outro.",
+          "Alguém chegou sem presente: a pessoa pode assistir, ser o juiz ou usar um pacote reserva. Vale ter um ou dois presentes extras, porque o número de pacotes precisa ser igual ao de jogadores.",
+          "Uma criança ficou com algo que não serve para ela: antes de começar, combine que os adultos podem trocar com crianças no final, fora das regras do jogo.",
+        ],
+      },
+      {
+        heading: "Quando não usar o roubo",
+        paragraphs: [
+          "Com crianças pequenas, perder um presente recém-aberto costuma terminar em choro. Em equipes novas no trabalho, tirar algo da mão de um colega também pode constranger. Nesses casos, faça o amigo da onça com sorteio de nomes: cada um recebe um presente e ninguém perde nada.",
         ],
       },
     ],
@@ -668,56 +769,85 @@ export const GUIDES: readonly Guide[] = [
   },
   {
     slug: "erros-comuns-no-amigo-secreto",
-    title: "7 erros comuns no amigo secreto (e como evitar)",
+    title: "7 problemas no amigo secreto e como resolver",
     description:
-      "Os erros que mais estragam o amigo secreto: sorteio cedo demais, valor sem combinar, alguém tirar o próprio nome e desistências. Veja como evitar cada um.",
-    h1: "Os erros mais comuns no amigo secreto e como evitar cada um",
-    summary: "Sorteio cedo demais, valor sem combinar, desistências e outras ciladas.",
+      "Alguém desistiu, entrou depois do sorteio ou não levou presente? Veja como resolver 7 problemas do amigo secreto, com mensagens prontas para copiar.",
+    h1: "Deu problema no amigo secreto? Como resolver 7 situações",
+    summary: "Desistência, atraso, presente esquecido: o que fazer quando já deu errado, com mensagens prontas.",
     intro:
-      "Quase todo mundo já viveu um amigo secreto que deu errado: alguém que não levou presente, o sorteio refeito três vezes, o presente que claramente foi comprado no caminho da festa. A boa notícia é que a maioria desses problemas tem uma causa simples e uma solução fácil.",
-    updated: "2026-10-13",
-    emoji: "⚠️",
+      "Quase todo guia ensina a evitar problemas no amigo secreto. Este é para quando o problema já aconteceu: a pessoa desistiu ontem, o presente não chegou, alguém contou o segredo no grupo. Para cada situação, você encontra o que fazer agora e, quando ajuda, uma mensagem pronta para copiar. No fim, uma lista para evitar tudo isso no ano que vem.",
+    updated: "2026-12-27",
+    emoji: "🛟",
     sections: [
       {
-        heading: "1. Sortear antes de fechar a lista",
+        heading: "1. Alguém desistiu depois do sorteio",
         paragraphs: [
-          "Quando alguém entra depois do sorteio, é preciso refazer tudo, e quem já viu o resultado fica sabendo de mais coisa do que devia. Defina um prazo para confirmar e só sorteie depois dele.",
+          "Veja quanto tempo falta. Com mais de uma semana, o mais justo é refazer o sorteio sem a pessoa, desde que quase ninguém tenha comprado o presente. Pergunte isso antes de refazer, porque os pares mudam para todo mundo.",
+          "Com menos de uma semana, mantenha o sorteio e resolva os dois lados: quem desistiu entrega o presente que devia, e quem tirou essa pessoa entrega o dela mesmo assim ou combina outro destino para o presente.",
+          "Mensagem para quem desistiu: “Tranquilo, imprevisto acontece! Só me ajuda numa coisa: a pessoa que você tirou ficaria sem presente. Consegue comprar e deixar comigo até quinta? Não precisa me dizer agora quem é.”",
         ],
       },
       {
-        heading: "2. Não combinar o valor",
+        heading: "2. Uma pessoa quer entrar depois do sorteio",
         paragraphs: [
-          "Sem valor combinado, cada um imagina um número diferente, e a diferença aparece na hora de abrir os presentes. Combine um teto e repita a informação no lembrete.",
+          "Encaixar alguém no meio de um sorteio pronto quase sempre entrega um par. Se ninguém comprou nada, refaça com a pessoa incluída. Se já compraram, convide para a festa sem a troca ou monte uma dupla extra: um voluntário e a pessoa nova se presenteiam, sabendo quem é quem.",
+          "Mensagem para o grupo: “A Júlia quer entrar! Alguém já comprou o presente? Se ninguém comprou até hoje à noite, eu refaço o sorteio e todo mundo confere o resultado de novo.”",
         ],
       },
       {
-        heading: "3. Alguém tirar o próprio nome",
+        heading: "3. Alguém tirou o próprio nome",
         paragraphs: [
-          "É o clássico do papelzinho. Quando acontece, a pessoa avisa e o grupo inteiro precisa sortear de novo, ou ela troca escondido e o segredo vai embora. Um sorteio online resolve isso de vez, porque nunca deixa alguém tirar a si mesmo.",
+          "Acontece no papelzinho, nunca num sorteio online que confere as regras. Se todos ainda estão juntos, devolvam todos os papéis e sorteiem de novo. Trocar só com o vizinho é tentador, mas os dois passam a saber demais.",
+          "Se cada um já foi para casa, não tente consertar por mensagem. Refaça pelo celular e avise que o papel antigo não vale mais.",
         ],
       },
       {
-        heading: "4. O organizador saber todos os pares",
+        heading: "4. O segredo vazou",
         paragraphs: [
-          "Em muitos grupos, quem organiza acaba sabendo quem tirou quem, e a brincadeira perde a graça para ele. O ideal é que o sorteio seja feito de um jeito em que nem o organizador veja os pares.",
+          "Se vazou um par só, não faça nada no grupo: fale com os dois envolvidos e siga em frente. Comentar em público só espalha o que pouca gente tinha visto. Se vazou a lista inteira, como numa foto dos papéis, refaça o sorteio ou assuma a situação e mude a graça para o presente, trocando a adivinhação por uma brincadeira na entrega.",
+          "Mensagem para quem contou: “Ei, acho que escapou quem você tirou 😅 Apaga a mensagem, que eu não vou comentar nada no grupo.”",
         ],
       },
       {
-        heading: "5. Data muito perto",
+        heading: "5. O presente não chegou a tempo",
         paragraphs: [
-          "Sorteio na semana da festa obriga todo mundo a comprar correndo, e o presente sai pior. Duas semanas de antecedência é o mínimo; quatro, se houver gente recebendo presente pelo correio.",
+          "Leve um cartão com a foto do presente e a data prevista de entrega, dentro de uma caixa embrulhada. A pessoa participa da roda, tem algo para abrir e sabe o que vai receber. É muito melhor do que explicar o atraso do rastreio na frente de todo mundo.",
+          "Avise o organizador antes da festa. Ele pode deixar você entre os últimos da roda ou emprestar um presente reserva.",
         ],
       },
       {
-        heading: "6. Ninguém saber o que dar",
+        heading: "6. Alguém foi à festa sem presente",
         paragraphs: [
-          "Sem pistas, o presente vira loteria. Peça para todos montarem uma lista de desejos curta e incentive perguntas anônimas. Também vale olhar ideias por faixa de preço para se inspirar.",
+          "Organizador prevenido leva um presente reserva neutro, como uma caixa de bombons. Entregue discretamente para a pessoa esquecida antes de começar e acerte o valor depois. Sem reserva, um vale escrito à mão resolve: “vale um presente, entrega até sexta”.",
+          "O que não funciona é deixar para descobrir na roda. Pergunte na chegada, um por um: “trouxe o presente?”.",
         ],
       },
       {
-        heading: "7. Não ter plano para desistências",
+        heading: "7. Um presente muito acima ou abaixo do valor",
         paragraphs: [
-          "Combine desde o começo o que acontece se alguém desistir depois do sorteio. A regra mais justa é: quem desiste continua responsável pelo presente de quem tirou. Assim ninguém fica sem presente na festa.",
+          "Na hora, não comente. Quem recebeu agradece normalmente e a roda continua. Depois, se a diferença incomodou, o organizador conversa em particular com quem deu, sem supor má vontade: pode ter sido aperto de dinheiro ou um valor que a pessoa não viu.",
+          "Para o ano seguinte, troque “mais ou menos R$ 50” por uma faixa, como “de R$ 40 a R$ 60”. A faixa protege os dois lados e tira a dúvida de quem achou algo mais barato.",
+        ],
+      },
+      {
+        heading: "Refazer ou não refazer o sorteio?",
+        paragraphs: ["Na dúvida, use esta regra rápida:"],
+        bullets: [
+          "Ninguém comprou presente: refaça sem medo",
+          "Uma ou duas pessoas compraram: pergunte se o presente serve para outra pessoa; se servir, refaça",
+          "Metade já comprou: não refaça e resolva só o caso que deu problema",
+          "Falta menos de uma semana: não refaça, a menos que o grupo inteiro concorde",
+        ],
+      },
+      {
+        heading: "A lista de prevenção do organizador",
+        paragraphs: ["Cinco cuidados que evitam quase tudo o que está nesta página:"],
+        bullets: [
+          "Prazo para confirmar, com sorteio só depois dele",
+          "Regra de desistência escrita no convite",
+          "Valor em faixa, repetido no lembrete",
+          "Sorteio que não deixa ninguém se tirar nem mostra os pares ao organizador",
+          "Um presente reserva na sacola no dia da festa",
         ],
       },
     ],

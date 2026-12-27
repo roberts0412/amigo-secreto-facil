@@ -14,6 +14,7 @@ describe("páginas de ideias de presente", () => {
     const total = p.groups.reduce((n, g) => n + g.ideas.length, 0);
     expect(p.title).toContain(`${total} ideias`);
     expect(p.faq.length).toBeGreaterThanOrEqual(3);
+    expect(p.sections.length).toBeGreaterThanOrEqual(3);
     // ideias sem nome repetido na mesma página
     const names = p.groups.flatMap((g) => g.ideas.map((i) => i.name));
     expect(new Set(names).size).toBe(names.length);
