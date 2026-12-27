@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { formatGuideDate, getGuide, GUIDES, GUIDES_HUB } from "./guides";
 
@@ -18,6 +19,15 @@ describe("guias", () => {
   it("slugs, títulos e descrições são únicos", () => {
     for (const key of ["slug", "title", "description", "h1"] as const) {
       expect(new Set(GUIDES.map((g) => g[key])).size).toBe(GUIDES.length);
+    }
+  });
+
+  it("imagens existem e têm texto alternativo e tamanho", () => {
+    for (const img of GUIDES.flatMap((g) => g.sections.flatMap((s) => (s.image ? [s.image] : [])))) {
+      expect(existsSync(`public${img.src}`), img.src).toBe(true);
+      expect(img.alt.length).toBeGreaterThan(20);
+      expect(img.width).toBeGreaterThan(0);
+      expect(img.height).toBeGreaterThan(0);
     }
   });
 

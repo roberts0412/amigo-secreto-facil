@@ -44,12 +44,15 @@ export default async function GuidePage({ params }: Props) {
   const path = `${GUIDES_HUB.path}/${guide.slug}`;
   const others = GUIDES.filter((g) => g.slug !== guide.slug).slice(0, 4);
 
+  const images = guide.sections.flatMap((s) => (s.image ? [new URL(s.image.src, base).toString()] : []));
+
   const jsonLd = [
     {
       "@context": "https://schema.org",
       "@type": "Article",
       headline: guide.h1,
       description: guide.description,
+      ...(images.length ? { image: images } : {}),
       inLanguage: "pt-BR",
       datePublished: guide.updated,
       dateModified: guide.updated,
@@ -98,6 +101,20 @@ export default async function GuidePage({ params }: Props) {
               <ul className="ml-5 list-disc text-slate-700">
                 {s.bullets.map((b) => <li key={b}>{b}</li>)}
               </ul>
+            )}
+            {s.image && (
+              <figure className="mx-auto mt-2 w-full max-w-sm">
+                <img
+                  src={s.image.src}
+                  width={s.image.width}
+                  height={s.image.height}
+                  alt={s.image.alt}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-auto w-full rounded-2xl ring-1 ring-slate-200"
+                />
+                <figcaption className="mt-2 text-center text-sm text-slate-500">{s.image.caption}</figcaption>
+              </figure>
             )}
           </section>
         ))}

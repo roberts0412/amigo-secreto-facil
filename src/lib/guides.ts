@@ -7,10 +7,20 @@ import { EXTRA_GUIDES } from "./guides-extra";
  * Regras: título ≤ 60 caracteres, descrição 110–160, slug em kebab-case.
  */
 
+/** Print do site ou infográfico próprio, em public/guias. */
+export interface GuideImage {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+}
+
 export interface GuideSection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  image?: GuideImage;
 }
 
 export interface Guide {
@@ -88,6 +98,7 @@ export const GUIDES: readonly Guide[] = [
           "No papelzinho, sempre aparece alguém que tirou o próprio nome, e aí é preciso juntar todo mundo de novo. Com o sorteio online, o sistema garante que ninguém tira a si mesmo e respeita as exceções que você cadastrou.",
           "O ponto mais importante é que cada pessoa veja só o próprio resultado. Se o organizador também participa, é melhor que nem ele consiga ver os pares, para que a brincadeira seja justa para todos.",
         ],
+        image: { src: "/guias/painel.webp", width: 780, height: 1266, alt: "Painel do organizador com cinco participantes confirmados e o botão Realizar sorteio", caption: "O painel mostra quem confirmou e avisa se está tudo pronto para sortear." },
       },
       {
         heading: "6. Incentive a lista de desejos",
@@ -171,6 +182,7 @@ export const GUIDES: readonly Guide[] = [
         paragraphs: [
           "Casais e pessoas que moram juntas costumam ser exceção, porque já vão trocar presentes de qualquer forma. Em grupos de família, também é comum separar pais e filhos pequenos. O importante é decidir antes: as exceções precisam entrar no sorteio, não ser resolvidas trocando papelzinho escondido depois.",
         ],
+        image: { src: "/guias/exclusoes.webp", width: 780, height: 1139, alt: "Tela de exclusões com a regra de que Bruno não pode tirar Carla e Carla não pode tirar Bruno", caption: "Exemplo de regra para um casal, nos dois sentidos." },
       },
       {
         heading: "E se alguém desistir depois do sorteio?",
@@ -258,6 +270,7 @@ export const GUIDES: readonly Guide[] = [
           "“Oi, pessoal! Vamos fazer o amigo secreto do time. O valor é até R$ 40 e a troca vai ser no dia 17, às 15h, na copa. Quem quiser participar entra pelo link até sexta, dia 5. É opcional, e quem não entrar está convidado para o lanche do mesmo jeito. Qualquer dúvida, me chama no privado.”",
           "Repare que a mensagem já responde valor, data, horário, local e prazo. Se faltar um desses, alguém vai perguntar no grupo, e a conversa se perde no meio das mensagens de trabalho.",
         ],
+        image: { src: "/guias/entrar.webp", width: 780, height: 1639, alt: "Tela de convite com data, local, valor e o campo para entrar com o nome", caption: "O que o colega vê ao abrir o link: data, local e valor já aparecem." },
       },
       {
         heading: "Como chegar a um valor justo",
@@ -368,6 +381,7 @@ export const GUIDES: readonly Guide[] = [
           "Casal normalmente já troca presente entre si, então vale cadastrar a regra de que um não tira o outro. Faça isso antes do sorteio e nos dois sentidos.",
           "Cuidado para não exagerar nas restrições. Numa família pequena, se ninguém pode tirar quem mora junto, irmão nem cunhado, sobram poucas combinações e fica fácil adivinhar os pares, ou o sorteio nem fecha. Com menos de oito pessoas, limite as regras aos casais.",
         ],
+        image: { src: "/guias/exclusoes.webp", width: 780, height: 1139, alt: "Tela de exclusões com a regra de que Bruno não pode tirar Carla e Carla não pode tirar Bruno", caption: "A opção “Nos dois sentidos” cuida do casal inteiro de uma vez." },
       },
       {
         heading: "Parentes que moram longe",
@@ -403,59 +417,78 @@ export const GUIDES: readonly Guide[] = [
     description:
       "Como fazer amigo secreto à distância com amigos ou família em outras cidades: sorteio online, envio do presente, prazos de entrega e revelação por vídeo.",
     h1: "Amigo secreto à distância: como fazer com o grupo longe",
-    summary: "Sorteio online, prazos de entrega e revelação por chamada de vídeo.",
+    summary: "Sorteio online, cronograma de envio, embalagem e roteiro da revelação por vídeo.",
     intro:
-      "Amigos que se espalharam pelo país, família dividida entre cidades, equipe de trabalho remota: dá, sim, para manter o amigo secreto. A diferença é que o presente precisa viajar, então o planejamento começa um pouco mais cedo.",
-    updated: "2026-10-13",
+      "Amigos espalhados pelo país, família dividida entre cidades, equipe remota: dá para manter o amigo secreto. A diferença é que o presente precisa viajar, e é aí que quase tudo dá errado. Este guia cuida do que muda à distância: endereço, prazo, frete e a chamada de vídeo.",
+    updated: "2026-12-27",
     emoji: "📦",
     sections: [
       {
-        heading: "Sorteio sem ninguém junto",
+        heading: "O cronograma, de trás para frente",
         paragraphs: [
-          "No formato à distância, o sorteio precisa ser feito pela internet. Cada participante entra pelo link, confirma presença e, depois do sorteio, vê apenas quem tirou. Ninguém precisa estar online ao mesmo tempo.",
+          "Comece pela data da chamada e volte. Para uma revelação no dia 20 de dezembro, por exemplo, o presente precisa estar na casa da pessoa uns dias antes, e o sorteio tem que sair ainda em novembro.",
         ],
+        image: { src: "/guias/distancia.webp", width: 840, height: 1604, alt: "Linha do tempo do amigo secreto à distância, do convite cinco semanas antes até a chamada de vídeo", caption: "Um cronograma com folga para os atrasos de dezembro." },
       },
       {
-        heading: "Endereço de entrega",
+        heading: "O sorteio, sem ninguém junto",
         paragraphs: [
-          "Esse é o ponto que mais trava o amigo secreto à distância. Algumas formas de resolver sem expor o endereço de todo mundo no grupo:",
+          "Mande o link do grupo e dê alguns dias para todo mundo entrar. Ninguém precisa estar online na mesma hora: quem está em outro fuso confirma quando acordar. Depois do sorteio, cada um vê só quem tirou, no próprio celular.",
+        ],
+        image: { src: "/guias/revelado.webp", width: 780, height: 737, alt: "Tela do Amigo Secreto Fácil mostrando para um participante que ele tirou Elisa", caption: "Cada pessoa vê só o próprio resultado. Os nomes são de um grupo de exemplo." },
+      },
+      {
+        heading: "Como descobrir o endereço sem se entregar",
+        paragraphs: [
+          "Pedir o endereço no privado revela quem tirou quem. Pedir no grupo expõe a casa de todo mundo. Estes caminhos evitam os dois problemas:",
         ],
         bullets: [
-          "Cada pessoa coloca o endereço na própria lista de desejos, que só quem a tirou vê",
-          "Quem tirou a pessoa pede o endereço por mensagem anônima",
-          "Comprar em loja online e mandar entregar direto no endereço do sorteado",
+          "Cada pessoa anota o endereço como observação na lista de desejos, que só quem a tirou consegue ver",
+          "Quem tirou pergunta pela mensagem anônima do grupo",
+          "O organizador recebe os endereços de todos e passa apenas o necessário, mas aí ele fica sabendo dos pares",
+          "Quem não quer informar a própria casa pode indicar o trabalho ou um ponto de retirada",
         ],
       },
       {
-        heading: "Comece mais cedo",
+        heading: "Loja entrega direto ou você envia?",
         paragraphs: [
-          "Entregas atrasam muito em dezembro. Faça o sorteio com pelo menos quatro semanas de antecedência e combine uma data limite para o envio, alguns dias antes da revelação. Assim ninguém fica sem presente na hora da chamada.",
-        ],
-      },
-      {
-        heading: "Como fazer a revelação por vídeo",
-        paragraphs: [
-          "Marque uma chamada de vídeo e peça que ninguém abra o presente antes. Na chamada, a roda funciona como na festa: a pessoa descreve quem tirou, o grupo adivinha e quem foi revelado abre o presente ao vivo.",
-          "Dica: peça para cada pessoa colocar um bilhete dentro do pacote sem assinar. Quem recebe lê em voz alta e o grupo tenta adivinhar quem escreveu.",
-        ],
-      },
-      {
-        heading: "Presentes que viajam bem",
-        paragraphs: [
-          "Prefira itens que não quebram e não estragam: livros, acessórios, itens de papelaria, jogos de cartas e camisetas. Chocolates funcionam bem no inverno, mas no calor do fim do ano brasileiro podem chegar derretidos. Melhor evitar.",
+          "Comprar online com entrega no endereço da pessoa é o mais prático, e muitas vezes o frete sai mais barato. O problema é a surpresa: o pacote pode chegar com o nome de quem comprou na etiqueta ou na nota. Veja se a loja tem opção de presente e, em último caso, avise a pessoa para não ler a etiqueta.",
+          "Enviar você mesmo permite caprichar no embrulho e colocar um bilhete. No remetente, use o nome do grupo ou o do organizador, com um endereço real para o caso de devolução.",
         ],
       },
       {
         heading: "Frete entra no valor?",
         paragraphs: [
-          "Combine isso antes, porque o frete pode ser quase o preço do presente. A regra mais comum é: o valor combinado é só do presente, e cada um paga o próprio envio. Se o frete pesar para alguém, o grupo pode baixar o valor do presente para compensar.",
-          "Comprar em lojas online com frete grátis ou retirada perto da casa do sorteado também ajuda a manter o custo igual para todos.",
+          "Decida antes do sorteio, porque quem tirou um vizinho gasta bem menos do que quem tirou alguém do outro lado do país. A regra mais simples é o valor valer só para o presente. Se o frete pesar, combinem um teto total, como “até R$ 80 com a entrega”.",
+          "Outra saída é o presente digital: um vale-livro, um curso curto, um mês de assinatura ou uma playlist feita com carinho. Não tem frete nem atraso.",
         ],
       },
       {
-        heading: "Formato híbrido: parte junto, parte longe",
+        heading: "Presentes que viajam bem",
+        paragraphs: ["Pense em peso, tamanho e calor:"],
+        bullets: [
+          "Boas escolhas: livro, camiseta, jogo de cartas, papelaria, bolsa de pano, café em pacote",
+          "Só com muita proteção: caneca, porta-retrato e vela em pote de vidro",
+          "Evite: chocolate, que derrete no calor de dezembro, planta e líquido, que podem vazar ou nem ser aceitos no transporte",
+        ],
+      },
+      {
+        heading: "Roteiro da revelação por vídeo",
         paragraphs: [
-          "Quando a maioria vai estar na mesma festa e só alguns estão longe, dá para misturar. Quem está longe manda o presente para alguém da festa entregar, e entra por vídeo na hora da roda. Combine quem vai segurar o celular, para que a pessoa remota veja o grupo e não só o teto da sala.",
+          "Chamada longa cansa. Com até 12 pessoas, dá para fazer em uns 45 minutos:",
+        ],
+        bullets: [
+          "Peça uma foto do pacote fechado dois dias antes, para confirmar que todos chegaram",
+          "Nos primeiros cinco minutos, teste som e câmera de todo mundo",
+          "Uma pessoa conduz e chama os nomes, porque na chamada ninguém sabe de quem é a vez",
+          "Cada um dá três pistas sobre quem tirou; quando o grupo acerta, a pessoa abre o presente na câmera",
+          "Tire um print com todos segurando os presentes",
+        ],
+      },
+      {
+        heading: "E se um pacote não chegar?",
+        paragraphs: [
+          "Faça a revelação do mesmo jeito. Quem enviou mostra uma foto do presente na tela e conta por que escolheu. Quando o pacote chegar, a pessoa grava um vídeo abrindo e manda no grupo. Adiar a chamada inteira por causa de uma entrega costuma ser pior, porque reunir todo mundo de novo é difícil.",
         ],
       },
     ],
@@ -549,6 +582,7 @@ export const GUIDES: readonly Guide[] = [
         paragraphs: [
           "Multiplique o número de pessoas pelos minutos da brincadeira e some mais um minuto por pessoa, para abrir o presente e agradecer. Com 15 pessoas na descrição clássica, são 15 vezes três: 45 minutos. Se passar de uma hora, troque por uma dinâmica mais curta ou divida a roda em duas partes, com um intervalo para comer.",
         ],
+        image: { src: "/guias/tempo.webp", width: 840, height: 876, alt: "Gráfico com a duração da revelação para 15 pessoas: 30 minutos para charada e bilhete, 45 para as demais", caption: "Estimativa para 15 pessoas." },
       },
       {
         heading: "Se a roda travar",
@@ -562,60 +596,89 @@ export const GUIDES: readonly Guide[] = [
     slug: "como-descrever-seu-amigo-secreto",
     title: "Como descrever seu amigo secreto na revelação",
     description:
-      "Dicas para descrever seu amigo secreto na revelação: como montar a descrição, o que evitar, exemplos de frases e como deixar o grupo curioso até o fim.",
+      "Como descrever seu amigo secreto na revelação: roteiro de quatro frases, 20 exemplos para família, trabalho e amigos, e o que fazer se você não o conhece.",
     h1: "Como descrever o seu amigo secreto (sem entregar logo de cara)",
-    summary: "Como montar uma boa descrição, com exemplos e o que evitar.",
+    summary: "Um roteiro de quatro frases e 20 exemplos para família, trabalho e amigos.",
     intro:
-      "Muita gente trava na hora de descrever quem tirou: ou entrega o nome na primeira frase, ou fica tão vago que ninguém acerta. Uma boa descrição é como uma história curta: começa difícil e vai ficando mais fácil. Veja como montar a sua.",
-    updated: "2026-10-13",
+      "Muita gente trava na hora de descrever quem tirou: ou entrega o nome na primeira frase, ou fica tão vago que ninguém acerta. Uma boa descrição começa difícil e vai ficando fácil. Aqui estão um roteiro que cabe em um minuto e exemplos prontos para adaptar.",
+    updated: "2026-12-27",
     emoji: "🗣️",
     sections: [
       {
-        heading: "Comece pelo que poucas pessoas sabem",
+        heading: "O roteiro de quatro frases",
         paragraphs: [
-          "Abra com algo verdadeiro, mas pouco óbvio: um gosto, um hábito ou um talento escondido. Isso deixa o grupo curioso e faz todo mundo pensar em várias pessoas ao mesmo tempo.",
+          "Escreva uma frase de cada tipo, nesta ordem, e pare depois de cada uma para o grupo chutar. Se acertarem na segunda, ótimo: leia as outras mesmo assim, porque é a parte bonita.",
+        ],
+        image: { src: "/guias/descrever.webp", width: 840, height: 1168, alt: "Roteiro de quatro frases para descrever o amigo secreto: hábito, qualidade, lembrança e pista clara", caption: "Quatro frases, da pista mais difícil para a mais fácil." },
+      },
+      {
+        heading: "Um exemplo completo",
+        paragraphs: [
+          "“A pessoa que eu tirei faz palavras cruzadas escondida no intervalo. É a mais paciente que eu conheço. Este ano, ela me ajudou quando meu computador travou antes de uma apresentação. E está usando vermelho hoje.”",
+          "Repare que nenhuma frase é um elogio genérico. “É uma pessoa muito especial” serve para qualquer um da roda e não ajuda ninguém a adivinhar.",
         ],
       },
       {
-        heading: "Depois, uma qualidade",
-        paragraphs: [
-          "A revelação também é um momento de carinho. Fale de algo que você admira na pessoa: a paciência, o bom humor, a disposição para ajudar. Muita gente guarda essas palavras por mais tempo do que o próprio presente.",
-        ],
-      },
-      {
-        heading: "Termine com uma pista clara",
-        paragraphs: [
-          "Se ninguém acertou ainda, feche com algo que todo mundo reconhece: uma frase típica, a cor preferida, o lugar onde ela senta no escritório. Assim a revelação não se arrasta.",
-        ],
-      },
-      {
-        heading: "Exemplos de frases",
-        paragraphs: ["Algumas frases para adaptar à pessoa que você tirou:"],
+        heading: "Frases para a família",
+        paragraphs: ["Use manias que só quem convive conhece:"],
         bullets: [
-          "“A pessoa que eu tirei acorda cedo até no domingo e não entende quem dorme até tarde.”",
-          "“É aquela pessoa que sempre lembra do aniversário de todo mundo.”",
-          "“Se tiver café na mesa, essa pessoa já chegou antes de você.”",
-          "“Tem uma risada que dá para ouvir de outra sala.”",
-          "“É a primeira a mandar mensagem quando alguém precisa de ajuda.”",
+          "“Diz que está sem fome e come do prato dos outros.”",
+          "“Manda bom-dia no grupo antes das seis.”",
+          "“Sabe a história da família inteira e sempre conta a mesma.”",
+          "“Guarda todo pote de sorvete, e nunca tem sorvete dentro.”",
+          "“É para quem todo mundo liga quando alguma coisa quebra.”",
         ],
       },
       {
-        heading: "O que evitar",
-        paragraphs: [
-          "Evite comentários sobre peso, aparência, dinheiro ou assuntos que a pessoa não gostaria de ver expostos na frente do grupo. A piada só funciona quando quem é descrito também acha graça. Na dúvida, prefira uma lembrança boa a uma zoeira.",
+        heading: "Frases para o trabalho",
+        paragraphs: ["Fique em hábitos leves, que a pessoa contaria sem vergonha:"],
+        bullets: [
+          "“Se tem café fresco, foi essa pessoa que fez.”",
+          "“Responde ‘rapidinho’ e resolve mesmo.”",
+          "“Tem sempre um carregador para emprestar.”",
+          "“Começa toda reunião perguntando se estão ouvindo.”",
+          "“Sabe onde fica qualquer arquivo de 2019.”",
         ],
       },
       {
-        heading: "Se você não conhece bem a pessoa",
-        paragraphs: [
-          "No amigo secreto da firma, é comum tirar alguém com quem você quase não conversa. Nesse caso, observe nas semanas antes da festa: o que a pessoa leva para o almoço, como ela se veste, o que ela comenta nas reuniões. A lista de desejos também dá boas pistas para a descrição.",
+        heading: "Frases para os amigos",
+        paragraphs: ["Aqui cabe mais zoeira, desde que a pessoa ria junto:"],
+        bullets: [
+          "“Fala ‘estou chegando’ ainda no banho.”",
+          "“Escolhe o filme e dorme em dez minutos.”",
+          "“Tem uma teoria para tudo e prova de nada.”",
+          "“Decora a letra errada e canta com confiança.”",
+          "“Some por três semanas e volta como se nada tivesse acontecido.”",
         ],
       },
       {
-        heading: "Um roteiro pronto para usar",
+        heading: "Frases carinhosas para fechar",
+        paragraphs: ["Depois que o grupo acertar, uma frase sincera antes de entregar o presente faz diferença:"],
+        bullets: [
+          "“Fiquei feliz quando vi que era você.”",
+          "“Este ano foi mais leve porque você estava por perto.”",
+          "“Aprendi com você a não desistir na primeira.”",
+          "“Você talvez não saiba, mas aquela conversa me ajudou muito.”",
+          "“Espero que ano que vem a gente se veja mais.”",
+        ],
+      },
+      {
+        heading: "Se você mal conhece a pessoa",
         paragraphs: [
-          "Se der branco na hora, siga este roteiro de quatro frases: um hábito pouco conhecido, uma qualidade, uma lembrança com a pessoa e, por fim, uma pista óbvia. Por exemplo: “A pessoa que eu tirei faz palavras cruzadas escondida no intervalo. É a pessoa mais paciente que eu conheço. Ano passado me salvou quando meu computador travou antes de uma apresentação. E ela está usando vermelho hoje.”",
-          "Escreva as frases no celular antes da festa. Na hora da roda, com todo mundo olhando, é comum esquecer o que ia dizer.",
+          "Não invente intimidade. Observe nos dias anteriores: onde ela senta, o que leva para o lanche, do que ela ri. Uma pergunta para um colega próximo também ajuda, desde que ele guarde segredo.",
+          "Vale ainda descrever o que vocês têm em comum ou assumir a situação com humor: “A gente se falou três vezes este ano, e nas três ela foi gentil comigo.” É honesto, simpático e já é uma pista.",
+        ],
+      },
+      {
+        heading: "O que deixar de fora",
+        paragraphs: [
+          "Peso, aparência, idade, dinheiro, fim de relacionamento, demissão e qualquer coisa que a pessoa contou em particular. Um teste rápido: ela contaria isso para o grupo? Se não, a frase não é sua para usar.",
+        ],
+      },
+      {
+        heading: "Para quem fica nervoso",
+        paragraphs: [
+          "Leia do celular ou de um papel, sem pedir desculpa por isso. Olhe para uma pessoa conhecida enquanto fala e não se preocupe em ser engraçado. Se preferir, combine antes com o organizador para ser um dos primeiros, assim você não passa a festa toda ensaiando.",
         ],
       },
     ],
@@ -649,6 +712,7 @@ export const GUIDES: readonly Guide[] = [
           "Todos colocam os presentes no centro e tiram um número. O número 1 escolhe um pacote, abre e mostra para todo mundo. A partir do número 2, a pessoa da vez escolhe entre duas opções: abrir um pacote do centro ou roubar um presente já aberto.",
           "Quem foi roubado joga de novo na mesma hora: abre um pacote novo ou rouba de outra pessoa. Só não pode pegar de volta, naquele momento, o presente que acabou de perder. A vez passa para o próximo número quando alguém abre um pacote do centro.",
         ],
+        image: { src: "/guias/roubo.webp", width: 840, height: 1410, alt: "Resumo das regras do amigo da onça com roubo em cinco passos", caption: "As regras em um quadro, para deixar à mão durante o jogo." },
       },
       {
         heading: "As três regras que evitam briga",
@@ -706,63 +770,78 @@ export const GUIDES: readonly Guide[] = [
     description:
       "Como organizar amigo secreto ou amigo chocolate na escola: valor acessível, lista de desejos para crianças, combinados com os pais e como fazer a troca na sala.",
     h1: "Amigo secreto na escola: um guia para professores e pais",
-    summary: "Valor acessível, lista de desejos e combinados com as famílias.",
+    summary: "Bilhete para os pais, dicas por idade e um plano para ninguém ficar sem presente.",
     intro:
-      "Na escola, o amigo secreto e o amigo chocolate ajudam a turma a fechar o ano com um momento de carinho. Mas, com crianças, o organizador precisa pensar em detalhes que não aparecem entre adultos: todo mundo precisa receber algo, o valor precisa caber para todas as famílias e ninguém pode ficar de fora.",
-    updated: "2026-10-13",
+      "Na escola, o amigo secreto ajuda a turma a fechar o ano com um momento de carinho. Mas, com crianças, existe uma regra acima de todas: ninguém pode voltar para casa sem presente. Este guia mostra como organizar pensando nisso, com um bilhete pronto para as famílias.",
+    updated: "2026-12-27",
     emoji: "🏫",
     sections: [
       {
-        heading: "Combine com as famílias primeiro",
+        heading: "Comece pela coordenação",
         paragraphs: [
-          "Antes de sortear, mande um recado para os responsáveis explicando a brincadeira, o valor e a data. Peça que avisem se a criança não puder participar. Isso evita que uma criança fique sem presente no dia por esquecimento em casa.",
+          "Antes de falar com a turma, confirme se a escola permite a troca, se há regra sobre comida trazida de casa e qual dia atrapalha menos. Criança que ouve “vai ter amigo secreto” não esquece mais, então só anuncie quando estiver certo.",
         ],
       },
       {
-        heading: "Valor baixo e igual para todos",
+        heading: "Bilhete para as famílias",
         paragraphs: [
-          "Na escola, o valor precisa ser acessível para todas as famílias. Um teto baixo ou o amigo chocolate, em que todo mundo troca chocolates, são boas opções porque deixam a diferença de renda menos visível.",
+          "“Queridas famílias, a turma vai fazer um amigo secreto no dia 10 de dezembro. O presente é de até R$ 20 e pode ser feito em casa. A participação é opcional: respondam sim ou não até o dia 21 de novembro. Avisem também sobre alergias. Se o valor for um problema ou se a criança for faltar no dia, falem comigo em particular, que a gente dá um jeito.”",
+          "A última frase é a mais importante. Muitas famílias não dizem que não podem gastar, e a criança acaba aparecendo sem presente ou faltando à aula.",
         ],
       },
       {
-        heading: "Lista de desejos feita com os pais",
-        paragraphs: [
-          "Crianças pequenas ainda não sabem dizer bem o que querem dentro de um valor. Peça que cada família ajude a montar uma lista simples com duas ou três ideias. A lista também é o lugar para avisar sobre alergias, principalmente no amigo chocolate.",
-        ],
-      },
-      {
-        heading: "Tenha um plano para quem faltar",
-        paragraphs: [
-          "Sempre tem alguém que falta no dia ou esquece o presente. Uma boa prática é o professor ou a comissão de pais ter dois ou três presentes reserva, para que nenhuma criança volte para casa de mãos vazias.",
-        ],
-      },
-      {
-        heading: "A revelação na sala",
-        paragraphs: [
-          "Com crianças, brincadeiras como desenho e mímica funcionam melhor do que descrições longas. Faça uma roda e mantenha o ritmo: em turmas grandes, um minuto por criança já é suficiente.",
-        ],
-      },
-      {
-        heading: "Sorteio online com responsáveis",
-        paragraphs: [
-          "Para turmas de crianças pequenas, quem entra no grupo online é o responsável, com o nome da criança. Cada família vê só quem a criança tirou, e o professor não precisa sortear papelzinho em sala, onde alguém sempre acaba vendo o papel do colega.",
-        ],
-      },
-      {
-        heading: "Ideias de presente para crianças",
-        paragraphs: ["Presentes que costumam agradar em várias idades e cabem em valores baixos:"],
+        heading: "O que funciona em cada idade",
+        paragraphs: ["A mesma brincadeira muda bastante conforme a turma:"],
         bullets: [
-          "Livros infantis ou gibis",
-          "Kits de desenho, massinha ou adesivos",
-          "Jogos de cartas simples e quebra-cabeças",
-          "Garrafinha ou estojo com personagem que a criança gosta",
-          "No amigo chocolate: barras e bombons sem itens que costumam causar alergia, se houver aviso",
+          "Até 5 anos: melhor uma troca sem segredo, em que cada criança entrega um desenho ou um livrinho para o colega indicado pela professora",
+          "De 6 a 8 anos: sorteio com ajuda dos pais e revelação com desenho; o segredo dura poucos dias",
+          "De 9 a 11 anos: já dá para fazer o amigo secreto completo, com pistas e bilhetes",
+          "Adolescentes: eles organizam, escolhem o valor e a brincadeira; o adulto cuida para ninguém ficar de fora",
         ],
       },
       {
-        heading: "Com adolescentes, deixe eles organizarem",
+        heading: "O sorteio com os responsáveis",
         paragraphs: [
-          "Nas turmas mais velhas, a brincadeira fica melhor quando os próprios alunos organizam, com o professor só acompanhando. Eles escolhem o valor, o tipo de brincadeira (amigo da onça faz muito sucesso nessa idade) e a dinâmica da revelação. O papel do adulto é garantir que ninguém fique de fora e que as piadas não passem do ponto.",
+          "No papelzinho em sala, alguém sempre mostra para o melhor amigo. Pelo celular, o responsável entra no grupo da turma usando o primeiro nome da criança e a inicial do sobrenome, e só aquela família vê o resultado. Evite nome completo e não coloque foto nem telefone da criança.",
+          "Se alguma família não usa celular, a professora ou alguém da secretaria entra no lugar dela e manda o resultado num envelope fechado.",
+        ],
+        image: { src: "/guias/entrar.webp", width: 780, height: 1639, alt: "Tela de convite do Amigo Secreto Fácil, com os dados do evento e o campo para entrar com o nome", caption: "O responsável abre o link, digita o nome e cria um PIN. Não precisa de e-mail." },
+      },
+      {
+        heading: "Quando duas crianças não se dão bem",
+        paragraphs: [
+          "O professor conhece a turma e sabe quais pares podem terminar em choro. Cadastre a restrição antes do sorteio, sem comentar com as famílias. E combine com a classe, logo no começo, a resposta para qualquer presente: olhar para o colega e agradecer.",
+        ],
+      },
+      {
+        heading: "O presente reserva é obrigatório",
+        paragraphs: [
+          "Alguém vai faltar, esquecer ou trazer algo quebrado. Tenha um presente extra para cada dez crianças, mais ou menos, já embrulhado e neutro: livro, jogo de cartas ou kit de desenho. A comissão de pais pode dividir o custo.",
+          "Na manhã da troca, confira discretamente quem trouxe. Entregar o reserva antes da roda evita que a criança descubra na frente de todos.",
+        ],
+      },
+      {
+        heading: "Ideias de até R$ 20",
+        paragraphs: ["Prefira o que serve para qualquer criança, sem separar presente de menino e de menina:"],
+        bullets: [
+          "Gibi, livro de bolso ou passatempo",
+          "Massinha, canetinhas, adesivos ou bloco de desenho",
+          "Baralho, dominó ou quebra-cabeça pequeno",
+          "Bola pequena, corda de pular ou pião",
+          "Feito em casa: marcador de página, pulseira ou um vale-brincadeira no recreio",
+        ],
+      },
+      {
+        heading: "Amigo chocolate: atenção às alergias",
+        paragraphs: [
+          "O amigo chocolate é barato e fácil, mas só funciona se todo mundo puder comer. Pergunte por escrito sobre leite, amendoim, castanhas, glúten e diabetes. Se houver alergia grave na turma, troque o chocolate por papelaria para a classe inteira, em vez de deixar uma criança de fora.",
+          "Mande os chocolates fechados para casa, para a família conferir o rótulo.",
+        ],
+      },
+      {
+        heading: "A troca em 40 minutos",
+        paragraphs: [
+          "Com 25 crianças, um minuto e meio para cada uma dá quase 40 minutos, que é o limite da atenção delas. Faça a roda depois do recreio, use pistas curtas e deixe todo mundo abrir o presente junto no final. Assim ninguém compara um por um.",
         ],
       },
     ],
@@ -807,6 +886,7 @@ export const GUIDES: readonly Guide[] = [
           "Se vazou um par só, não faça nada no grupo: fale com os dois envolvidos e siga em frente. Comentar em público só espalha o que pouca gente tinha visto. Se vazou a lista inteira, como numa foto dos papéis, refaça o sorteio ou assuma a situação e mude a graça para o presente, trocando a adivinhação por uma brincadeira na entrega.",
           "Mensagem para quem contou: “Ei, acho que escapou quem você tirou 😅 Apaga a mensagem, que eu não vou comentar nada no grupo.”",
         ],
+        image: { src: "/guias/sorteado.webp", width: 780, height: 1060, alt: "Painel depois do sorteio, avisando que nem o organizador vê quem tirou quem", caption: "No sorteio online, nem o organizador consegue vazar a lista: ele não vê os pares." },
       },
       {
         heading: "5. O presente não chegou a tempo",

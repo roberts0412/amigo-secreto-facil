@@ -31,6 +31,7 @@ export const EXTRA_GUIDES: readonly Guide[] = [
           "Em vez de o organizador anotar o nome de cada um, crie o grupo do amigo secreto num site de sorteio e mande o link de convite no WhatsApp. Cada pessoa entra pelo próprio celular, digita o nome e, se quiser, já monta a lista de desejos.",
           "Isso evita os erros mais comuns: nome escrito errado, alguém esquecido na lista e a pergunta eterna de quem já confirmou. O organizador acompanha quem entrou sem precisar cobrar no grupo.",
         ],
+        image: { src: "/guias/convite.webp", width: 780, height: 1597, alt: "Tela do grupo recém-criado, com os botões para compartilhar no WhatsApp e copiar o link", caption: "Depois de criar o grupo, é só tocar em “Compartilhar no WhatsApp”." },
       },
       {
         heading: "3. Sorteie só depois que todo mundo entrar",
@@ -50,6 +51,7 @@ export const EXTRA_GUIDES: readonly Guide[] = [
           "Inclua tamanho de roupa e numeração de calçado quando for o caso",
           "Combine que ninguém comenta no grupo quem tirou quem",
         ],
+        image: { src: "/guias/lista.webp", width: 780, height: 751, alt: "Lista de desejos com livro de receitas e pantufa tamanho 38, com preços aproximados", caption: "Uma lista curta, com tamanho e preço, já resolve." },
       },
       {
         heading: "5. Lembretes que não enchem o grupo",
@@ -146,59 +148,78 @@ export const EXTRA_GUIDES: readonly Guide[] = [
     description:
       "Ideias de temas para deixar o amigo secreto diferente: presente feito à mão, livro, R$ 10, cheiroso, comida típica e mais, com regras simples para cada um.",
     h1: "12 temas para fazer um amigo secreto diferente este ano",
-    summary: "Ideias de temas com regras simples para fugir do presente de sempre.",
+    summary: "Doze temas com a regra de cada um, valor sugerido e o cuidado para não dar errado.",
     intro:
-      "Quando o grupo faz amigo secreto todo ano, os presentes começam a se repetir: caneca, meia, chocolate. Um tema resolve isso de um jeito simples, porque dá uma direção para todo mundo e deixa a revelação mais divertida. Abaixo estão doze ideias testadas, com a regra principal de cada uma.",
-    updated: "2026-11-15",
+      "Quando o grupo faz amigo secreto todo ano, os presentes começam a se repetir: caneca, meia, chocolate. Um tema resolve isso de um jeito simples, porque dá uma direção para todo mundo. Abaixo estão doze ideias, com a regra principal, um valor sugerido e o cuidado que cada uma pede.",
+    updated: "2026-12-27",
     emoji: "🎨",
     sections: [
       {
-        heading: "Temas que economizam",
+        heading: "Escolha pelo que o seu grupo precisa",
         paragraphs: [
-          "Bons para grupos grandes, firma ou fim de ano apertado. A criatividade conta mais do que o valor:",
+          "Antes de olhar a lista, pense no que incomodou no ano passado. Se foi o gasto, vá para os temas que economizam. Se foram presentes sem graça, escolha um tema que ajude a acertar. Se a festa ficou morna, vá para os que fazem rir.",
         ],
+        image: { src: "/guias/temas.webp", width: 840, height: 1504, alt: "Quadro com os 12 temas divididos em três grupos: para economizar, para acertar e para rir", caption: "Os 12 temas em um quadro só. Dá para salvar e mandar no grupo." },
+      },
+      {
+        heading: "Temas para economizar",
+        paragraphs: ["Bons para grupos grandes, firma ou fim de ano apertado:"],
         bullets: [
-          "Até R$ 10: vale tudo, desde que caiba no valor; os presentes mais criativos sempre roubam a cena",
-          "Feito à mão: comida caseira, tricô, desenho, playlist ou qualquer coisa produzida por você",
-          "Presente usado: um objeto seu, em bom estado, que você acha que a outra pessoa vai gostar",
-          "Coisas da casa: utensílios úteis do dia a dia, como pano de prato bonito, pote ou tempero",
+          "Até R$ 10. Vale tudo que couber no valor, com nota ou etiqueta para provar. Cuidado: combine se o embrulho conta no preço",
+          "Feito à mão. Comida caseira, desenho, crochê, playlist com capa. Cuidado: avise com um mês, porque quem deixa para a véspera sofre",
+          "Presente de segunda mão. Um livro lido, um disco, um objeto seu em bom estado, com um bilhete contando a história. Cuidado: limpo, funcionando e sem cara de descarte",
+          "Coisas da casa. Pano de prato bonito, tempero, pote de vidro. Até R$ 30. Cuidado: evite produto de limpeza, que parece recado",
         ],
       },
       {
-        heading: "Temas que ajudam a acertar o presente",
-        paragraphs: [
-          "Funcionam bem quando as pessoas não se conhecem tanto, como em equipes novas no trabalho:",
-        ],
+        heading: "Temas para acertar no presente",
+        paragraphs: ["Funcionam bem quando as pessoas não se conhecem tanto:"],
         bullets: [
-          "Livro: cada um dá um livro de que gostou, com um bilhete explicando o motivo",
-          "Cheiroso: perfume, vela, sabonete ou hidratante, dentro do valor combinado",
-          "Comida da sua cidade: um doce, tempero ou bebida típica de onde você nasceu",
-          "Planta: suculentas e mudas pequenas agradam e duram bem mais que o fim de ano",
+          "Livro. Um livro de que você gostou, com dedicatória explicando o motivo. Até R$ 60. Cuidado: inclua a nota de troca",
+          "Cheiroso. Vela, sabonete, difusor. Até R$ 50. Cuidado: pergunte antes se alguém tem alergia ou enxaqueca com cheiro forte",
+          "Comida da minha terra. Um doce, tempero ou café de onde você nasceu. Até R$ 40. Cuidado: confira validade e restrições",
+          "Planta. Suculenta, erva para tempero ou muda pequena. Até R$ 40. Cuidado: se a pessoa tem gato ou cachorro, pesquise se a planta é tóxica para eles",
         ],
       },
       {
         heading: "Temas para rir na revelação",
-        paragraphs: [
-          "Para turmas com intimidade, em que todo mundo gosta de brincadeira:",
-        ],
+        paragraphs: ["Para turmas com intimidade:"],
         bullets: [
-          "Amigo da onça: o presente mais inusitado possível, sem passar do ponto",
-          "Presente com uma letra: algo que comece com a inicial do nome de quem você tirou",
-          "Embrulho criativo: o presente é simples, mas o embrulho precisa ser memorável",
-          "Mistério: o presente vem em várias caixas, uma dentro da outra",
+          "Mesma letra. O presente começa com a inicial de quem vai receber: para a Paula, pantufa, pipoca ou planta. Cuidado: libere o sobrenome para quem se chama Xavier",
+          "Uma cor só. Todo grupo recebe uma cor e o presente inteiro, com embrulho, segue essa cor. Rende uma foto ótima no final",
+          "Embrulho impossível. O presente é simples, mas abrir precisa dar trabalho: caixa dentro de caixa, muita fita, nós. Cuidado: nada de vidro nem de objeto cortante",
+          "Infância. Algo que lembre o tempo de escola da pessoa: um doce antigo, um jogo, um brinquedo da época. Cuidado: descubra a idade antes de escolher a década",
         ],
       },
       {
-        heading: "Como combinar o tema com o grupo",
+        heading: "Como fazer o grupo aceitar o tema",
         paragraphs: [
-          "Proponha duas ou três opções de tema e deixe o grupo votar, em vez de escolher sozinho. Assim ninguém se sente obrigado a algo que não gosta. Depois de definido, repita o tema e o valor no convite e no lembrete da semana da troca.",
-          "Se o grupo for misto, com crianças e adultos, prefira temas que todos consigam cumprir, como livro ou presente com uma letra.",
+          "Não pergunte “alguém tem ideia de tema?”, porque a conversa morre ali. Leve três opções prontas e abra uma enquete no WhatsApp com prazo de um dia. Se empatar, quem organiza decide.",
+          "Uma mensagem para copiar: “Este ano o amigo secreto vai ter tema! Votem até amanhã: 1) Livro, 2) Comida da minha terra, 3) Mesma letra. O valor é até R$ 50 em qualquer um deles.”",
         ],
       },
       {
-        heading: "A revelação também pode ter tema",
+        heading: "Escreva a regra em uma frase",
         paragraphs: [
-          "Combine uma forma de revelar que converse com o tema escolhido. No tema livro, cada pessoa lê o bilhete antes de entregar o presente. No feito à mão, quem recebe tenta adivinhar quem fez. No amigo da onça, vale montar uma votação para o presente mais engraçado da noite. Pequenos detalhes assim transformam a troca no momento mais lembrado da festa.",
+          "Tema confuso gera presente fora do tema. Se você não consegue explicar em uma frase, simplifique. “Presente sustentável” deixa dúvida; “presente usado ou feito por você” todo mundo entende.",
+          "Coloque a frase no recado do grupo e repita no lembrete da semana da troca. Defina também o que acontece se alguém fugir do tema. A melhor punição é leve: a pessoa lava a louça ou canta uma música.",
+        ],
+      },
+      {
+        heading: "Combine a revelação com o tema",
+        paragraphs: ["Pequenos ajustes deixam a hora da troca mais especial:"],
+        bullets: [
+          "Livro: quem dá lê a dedicatória em voz alta antes de entregar",
+          "Comida da minha terra: todo mundo abre na mesa e prova junto",
+          "Feito à mão: a pessoa que recebeu tenta adivinhar quem fez",
+          "Embrulho impossível: marque no cronômetro quem demora mais para abrir",
+          "Infância: cada um leva uma foto de criança e o grupo adivinha de quem é",
+        ],
+      },
+      {
+        heading: "Quando é melhor não ter tema",
+        paragraphs: [
+          "Se é a primeira vez do grupo, se muita gente vai entrar em cima da hora ou se há crianças pequenas, faça o amigo secreto simples, com lista de desejos. Tema é um tempero: funciona melhor quando todo mundo já conhece a brincadeira.",
         ],
       },
     ],
